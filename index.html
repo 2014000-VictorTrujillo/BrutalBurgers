@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Brutal Burger</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="logo.png">
+
+<h2>Brutal Burger</h2>
+
+</div>
+
+<nav>
+
+<button onclick="mostrarPantalla('inicio')">Inicio</button>
+
+<button onclick="mostrarPantalla('menu')">Menú</button>
+
+<button onclick="mostrarPantalla('carrito')">Carrito</button>
+
+<button onclick="mostrarPantalla('perfil')">Perfil</button>
+
+</nav>
+
+</header>
+
+<!-- INICIO -->
+
+<section id="inicio" class="pantalla activa">
+
+<div class="banner">
+
+<img src="logo.png">
+
+<div class="textoBanner">
+
+<h1>Las mejores hamburguesas de masa madre de toda Guatemala</h1>
+
+<p>Ingredientes frescos todos los días.</p>
+
+<button onclick="mostrarPantalla('menu')">
+
+Ordenar Ahora
+
+</button>
+
+</div>
+
+</div>
+
+<div class="promociones">
+
+<div class="promo">
+
+🍔 2x1 todos los martes
+
+</div>
+
+<div class="promo">
+
+🥤 Refresco gratis en compras mayores a Q100
+
+</div>
+
+<div class="promo">
+
+🍟 Papas grandes por solo Q10
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MENU -->
+
+<section id="menu" class="pantalla">
+
+<h1>Nuestro Menú</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="1.png">
+
+<h2>The Muscle Builder Smash</h2>
+
+<p>Q28</p>
+
+<button onclick="seleccionarHamburguesa('The Muscle Builder Smash',28)">
+
+Seleccionar
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="2.png">
+
+<h2>The Clean and Spicy Chicken</h2>
+
+<p>Q38</p>
+
+<button onclick="seleccionarHamburguesa('The Clean and Spicy Chicken',38)">
+
+Seleccionar
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="3.png">
+
+<h2>The Keto Smash</h2>
+
+<p>Q45</p>
+
+<button onclick="seleccionarHamburguesa('The Keto Smash',45)">
+
+Seleccionar
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TIPO -->
+
+<section id="tipo" class="pantalla">
+
+<h1>¿Cómo deseas tu pedido?</h1>
+
+<div class="tipoPedido">
+
+<button onclick="tipoNormal()">
+
+Solo Hamburguesa
+
+</button>
+
+<button onclick="tipoMenu()">
+
+Combo
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ACOMPAÑAMIENTO -->
+
+<section id="acompanamiento" class="pantalla">
+
+<h1>Escoge tu acompañamiento</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="4.png">
+
+<h2>Papas Fritas</h2>
+
+<button onclick="acompanamiento('Papas Fritas')">
+
+Elegir
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="5.png">
+
+<h2>Camote Frito</h2>
+
+<button onclick="acompanamiento('Camote Frito')">
+
+Elegir
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BEBIDAS -->
+
+<section id="bebidas" class="pantalla">
+
+<h1>Selecciona tu bebida</h1>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="6.png">
+
+<h2>Coca-Cola</h2>
+
+<button onclick="bebida('Coca-Cola')">
+
+Elegir
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="7.png">
+
+<h2>Sprite</h2>
+
+<button onclick="bebida('Sprite')">
+
+Elegir
+
+</button>
+
+</div>
+	
+<div class="card">
+
+<img src="8.png">
+
+<h2>Limonada</h2>
+
+<button onclick="bebida('Limonada')">
+
+Elegir
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="9.png">
+
+<h2>Horchata</h2>
+
+<button onclick="bebida('Horchata')">
+
+Elegir
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="10.png">
+
+<h2>Agua Pura</h2>
+
+<button onclick="bebida('Agua Pura')">
+
+Elegir
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="11.png">
+
+<h2>Café</h2>
+
+<button onclick="bebida('Café')">
+
+Elegir
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CARRITO -->
+
+<section id="carrito" class="pantalla">
+
+<h1>Mi Pedido</h1>
+
+<div id="pedido"></div>
+
+<h2 id="total">Total: Q0</h2>
+
+<button onclick="mostrarPantalla('pago')">
+
+Finalizar Pedido
+
+</button>
+
+</section>
+
+<!-- PAGO -->
+
+<section id="pago" class="pantalla">
+
+<h1>Finalizar Compra</h1>
+
+<input type="text" placeholder="Nombre Completo">
+
+<input type="text" placeholder="Teléfono">
+
+<input type="text" placeholder="Dirección">
+
+<input type="text" placeholder="Número de Tarjeta">
+
+<input type="text" placeholder="Fecha de vencimiento">
+
+<input type="password" placeholder="CVV">
+
+<button>
+
+Pagar Ahora
+
+</button>
+
+</section>
+
+<!-- PERFIL -->
+
+<section id="perfil" class="pantalla">
+
+<h1>Mi Perfil</h1>
+
+<p>Próximamente...</p>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>

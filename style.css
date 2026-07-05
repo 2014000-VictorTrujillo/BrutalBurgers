@@ -1,0 +1,262 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#F8FBFF;
+  color:#2D3A4A;
+}
+
+header{
+  background:#4DA8FF;
+  color:white;
+  padding:15px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo img{
+  width:60px;
+  height:60px;
+  object-fit:contain;
+  background:white;
+  border-radius:50%;
+  padding:5px;
+}
+
+nav button{
+  background:#EAD8FF;
+  color:#2D3A4A;
+  border:none;
+  padding:10px 16px;
+  border-radius:25px;
+  margin:4px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+nav button:hover{
+  background:white;
+}
+
+.pantalla{
+  display:none;
+  padding:25px;
+  animation:aparecer .3s ease;
+}
+
+.activa{
+  display:block;
+}
+
+@keyframes aparecer{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.banner{
+  min-height:350px;
+  background:#DFF4FF;
+  border-radius:30px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  overflow:hidden;
+  align-items:center;
+}
+
+.banner img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.textoBanner{
+  padding:35px;
+}
+
+.textoBanner h1{
+  font-size:42px;
+  margin-bottom:15px;
+  color:#2D3A4A;
+}
+
+.textoBanner p{
+  font-size:18px;
+  margin-bottom:20px;
+}
+
+button{
+  background:#B388FF;
+  color:white;
+  border:none;
+  padding:12px 20px;
+  border-radius:25px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover{
+  background:#8E5AE8;
+}
+
+.promociones{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+  margin-top:25px;
+}
+
+.promo{
+  background:#FFFFFF;
+  border:2px solid #DFF4FF;
+  padding:20px;
+  border-radius:20px;
+  text-align:center;
+  font-weight:bold;
+  box-shadow:0 5px 15px rgba(77,168,255,0.18);
+}
+
+h1{
+  margin-bottom:20px;
+  color:#4DA8FF;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  border-radius:25px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 6px 18px rgba(179,136,255,0.18);
+  transition:0.3s;
+  border:1px solid #EAD8FF;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:20px;
+  margin-bottom:12px;
+}
+
+.card h2{
+  font-size:20px;
+  margin-bottom:8px;
+  color:#2D3A4A;
+}
+
+.card p{
+  font-size:18px;
+  font-weight:bold;
+  color:#B388FF;
+  margin-bottom:10px;
+}
+
+.tipoPedido{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 6px 18px rgba(77,168,255,0.18);
+  border:1px solid #DFF4FF;
+}
+
+.tipoPedido button{
+  font-size:18px;
+  margin:10px;
+}
+
+#pedido{
+  background:white;
+  padding:20px;
+  border-radius:20px;
+  margin-bottom:20px;
+  line-height:1.8;
+  box-shadow:0 6px 18px rgba(77,168,255,0.18);
+  border:1px solid #DFF4FF;
+}
+
+#total{
+  background:#B388FF;
+  color:white;
+  padding:15px;
+  border-radius:20px;
+  display:inline-block;
+  margin-bottom:15px;
+}
+
+input{
+  display:block;
+  width:100%;
+  max-width:500px;
+  padding:14px;
+  margin:12px 0;
+  border:1px solid #DFF4FF;
+  border-radius:15px;
+  font-size:15px;
+}
+
+input:focus{
+  outline:none;
+  border:2px solid #B388FF;
+}
+
+#pago button{
+  margin-top:10px;
+}
+
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+
+  nav{
+    text-align:center;
+  }
+
+  .banner{
+    grid-template-columns:1fr;
+  }
+
+  .textoBanner h1{
+    font-size:30px;
+  }
+
+  .pantalla{
+    padding:15px;
+  }
+
+  .card img{
+    height:150px;
+  }
+}
